@@ -1,0 +1,41 @@
+.div_quadrado {
+
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation: piscar 1s infinite;
+}
+@keyframes piscar {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.flex_container{
+  background-color: black;
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+}
+
+.flex_div1, .flex_div2, .flex_div3{
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  background-color: antiquewhite;
+}
+
+.flex_pai{
+  background-color: rgb(24, 6, 92);
+  width: 500px;
+  height: 200px;
+  display: flex;
+  }
+
+.flex_div1, .flex_div2, .flex_div3{
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  background-color: antiquewhite;
+}
